@@ -1,0 +1,17 @@
+class TugasKuliah:
+    def __init__(self, nama_tugas: str, deadline: str):
+        self.nama_tugas = nama_tugas
+        self.deadline = deadline
+
+    def get_info(self) -> str:
+        """Mengembalikan informasi tugas"""
+        return f"Tugas: {self.nama_tugas}\nDeadline: {self.deadline}"
+
+
+def main():
+    tugas = TugasKuliah("AI", "Senin")
+    print(tugas.get_info())
+
+
+if __name__ == "__main__":
+    main()
